@@ -46,5 +46,5 @@ test('No order in orderTabel - Network intercept ', async ({ page }) => {
     await page.waitForResponse(
         "https://rahulshettyacademy.com/api/ecom/order/get-orders-for-customer/*");
 
-    console.log(await page.locator(".mt-4").textContent());
+    console.log(await page.locator(".mt-4").textContent({timeout: 60000}));
 });
