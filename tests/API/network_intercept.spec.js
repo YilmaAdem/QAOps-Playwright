@@ -17,6 +17,7 @@ test.beforeAll(async () => {
 //=======Network intercepting for no order in the Order table========
 
 test('No order in orderTabel - Network intercept ', async ({ page }) => {
+    test.setTimeout(12000);
     await page.addInitScript(({ token, email }) => {
         window.localStorage.setItem('token', token);
         window.localStorage.setItem('userEmail', email);
