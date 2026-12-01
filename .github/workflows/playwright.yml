@@ -14,7 +14,7 @@ jobs:
         creds: ${{ secrets.AZURE_CREDENTIALS }
     - name: Run Playwright tests
       env:
-      PLAYWRIGHT_SERVICE_URL:${{ vars.PLAYWRIGHT_SERVICE_URL }
+       PLAYWRIGHT_SERVICE_URL:${{ vars.PLAYWRIGHT_SERVICE_URL }
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
       with:
