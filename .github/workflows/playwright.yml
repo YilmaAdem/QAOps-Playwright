@@ -31,7 +31,15 @@ jobs:
       - name: Azure Login
         uses: azure/login@v2
         with:
-          creds: ${{ secrets.AZURE_CREDENTIALS }}      
+          creds: ${{ secrets.AZURE_CREDENTIALS }}  
+      - name: Verify Workspace URL
+        run: |
+          echo "${PLAYWRIGHT_SERVICE_URL:+Workspace URL Found}"
+        env:
+          PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}    
+      - name: Verify Azure Identity
+        run: |
+          az account show    
       - name: Run Playwright Cloud Tests
         env:
           PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
