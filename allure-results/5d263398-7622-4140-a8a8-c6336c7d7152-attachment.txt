@@ -1,0 +1,2 @@
+baseURL = https://www.bestbuy.com
+Current URL: https://www.bestbuy.com/site/all-electronics-on-sale/all-tv-home-theater-on-sale/pcmcat1690836748285.c?id=pcmcat1690836748285

@@ -51,6 +51,8 @@ test('@Regression Playwright Test Level timeout ', async ({ browser }) => {
     //using slow timeout asseration 
     //await slowAssert(page.locator(".my-4")).toHaveText("Shop");
     await slowAssert(page.locator("h1.my-4")).toHaveText("Shop Name");
+    await page.locator("app-card").filter({ hasText: "Nokia Edge" })
+        .getByRole("button").click();
 })
 /*npx playwright test --UI , used as a test runner . It opens
 runner and you can see what is going on for each steps of the code

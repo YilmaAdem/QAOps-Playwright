@@ -1,0 +1,33 @@
+[
+  {
+    "createdBy": "",
+    "createdOn": "2026-11-30T20:21:47.906190+00:00",
+    "id": "/subscriptions/b5e3c73d-84cb-4aaa-9867-11158567af63/providers/Microsoft.Authorization/roleAssignments/3b25eb99-fb09-4bf8-9df4-c9c9192b4f8a",
+    "name": "3b25eb99-fb09-4bf8-9df4-c9c9192b4f8a",
+    "principalId": "ed5f584d-21be-4378-a1b9-14d23f375380",
+    "principalName": "yilma.mek_gmail.com#EXT#@yilmamekgmail.onmicrosoft.com",
+    "principalType": "User",
+    "roleDefinitionId": "/subscriptions/b5e3c73d-84cb-4aaa-9867-11158567af63/providers/Microsoft.Authorization/roleDefinitions/8e3af657-a8ff-443c-a75c-2fe8c4bcb635",
+    "roleDefinitionName": "Owner",
+    "scope": "/subscriptions/b5e3c73d-84cb-4aaa-9867-11158567af63",
+    "type": "Microsoft.Authorization/roleAssignments",
+    "updatedBy": "",
+    "updatedOn": "2026-11-30T20:21:47.906190+00:00"
+  },
+  {
+    "createdBy": "ed5f584d-21be-4378-a1b9-14d23f375380",
+    "createdOn": "2026-12-01T02:36:12.381093+00:00",
+    "id": "/subscriptions/b5e3c73d-84cb-4aaa-9867-11158567af63/resourceGroups/Ecommerce/providers/Microsoft.Storage/storageAccounts/pwstrgecommerced2de/providers/Microsoft.Authorization/roleAssignments/09fede16-d940-48fc-bc52-62191b1cfa7f",
+    "name": "09fede16-d940-48fc-bc52-62191b1cfa7f",
+    "principalId": "ed5f584d-21be-4378-a1b9-14d23f375380",
+    "principalName": "yilma.mek_gmail.com#EXT#@yilmamekgmail.onmicrosoft.com",
+    "principalType": "User",
+    "resourceGroup": "Ecommerce",
+    "roleDefinitionId": "/subscriptions/b5e3c73d-84cb-4aaa-9867-11158567af63/providers/Microsoft.Authorization/roleDefinitions/ba92f5b4-2d11-453d-a403-e96b0029c9fe",
+    "roleDefinitionName": "Storage Blob Data Contributor",
+    "scope": "/subscriptions/b5e3c73d-84cb-4aaa-9867-11158567af63/resourceGroups/Ecommerce/providers/Microsoft.Storage/storageAccounts/pwstrgecommerced2de",
+    "type": "Microsoft.Authorization/roleAssignments",
+    "updatedBy": "ed5f584d-21be-4378-a1b9-14d23f375380",
+    "updatedOn": "2026-12-01T02:36:12.381093+00:00"
+  }
+]

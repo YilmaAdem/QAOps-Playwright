@@ -10,9 +10,10 @@ const { trace } = require('node:console');
 const config = defineConfig({
   //test directory - where you can annotate to run tests 
   testDir: './tests',
-  retries: 1,  // fail test cases will rerun once after fail. Good for flaky test
+  testMatch:'**/*.spec.js',
+  retries: 0,  // fail test cases will rerun once after fail. Good for flaky test
   //timeout - manual configuration - globally
-  timeout: 12000,
+  timeout: 30 * 1000,
   reporter: [
     ['list'],
     ['html', {
